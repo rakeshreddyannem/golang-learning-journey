@@ -109,7 +109,7 @@ golang-learning-journey/
     └── ecommerce-backend/
 ```
 
-*The repository structure will grow as I progress through the learning journey.*
+_The repository structure will grow as I progress through the learning journey._
 
 ## 🛠️ Technologies and Tools
 
@@ -125,15 +125,15 @@ golang-learning-journey/
 
 I plan to build practical applications as I learn:
 
-| Project | Description | Status |
-|---|---|---|
-| Student Management | Basic student record management | Planned |
-| Banking Application | Basic banking operations | Planned |
-| Quiz Application | Interactive quiz application | Planned |
-| Task Management API | REST API for managing tasks | Planned |
-| URL Shortener | URL shortening backend service | Planned |
-| Employee Management System | Employee management backend | Planned |
-| E-commerce Backend | Backend for an online shopping platform | Planned |
+| Project                    | Description                             | Status  |
+| -------------------------- | --------------------------------------- | ------- |
+| Student Management         | Basic student record management         | Planned |
+| Banking Application        | Basic banking operations                | Planned |
+| Quiz Application           | Interactive quiz application            | Planned |
+| Task Management API        | REST API for managing tasks             | Planned |
+| URL Shortener              | URL shortening backend service          | Planned |
+| Employee Management System | Employee management backend             | Planned |
+| E-commerce Backend         | Backend for an online shopping platform | Planned |
 
 ## 📈 Learning Approach
 
@@ -152,4 +152,3 @@ To become proficient in Go programming and develop production-ready backend appl
 ---
 
 **Learning consistently, building practically, and improving every day!** 💻
-
